@@ -41,3 +41,17 @@ function provjeriGraf(commits) {
   };
 }
 
+//test
+const scenarijS5 = {
+  R: { id: "R", parents: [] },
+  A: { id: "A", parents: ["R"] },
+  B: { id: "B", parents: ["R"] },
+  M1: { id: "M1", parents: ["A", "B"] },
+  M2: { id: "M2", parents: ["A", "B"] }
+};
+
+const rezultat = provjeriGraf(scenarijS5);
+
+console.log("Je li graf aciklican?", rezultat.aciklican);
+console.log("Topoloski redoslijed:", rezultat.redoslijed);
+
