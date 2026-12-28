@@ -4,7 +4,8 @@ const fs = require("fs");
 const { provjeriGraf } = require("./provjeraGrafa");
 const { ucitajGitPovijest } = require("./ucitajGitPovijest");
 
-const tekst = fs.readFileSync("git-povijest.txt", "utf8");
+const nazivDatoteke = process.argv[2] || "git-povijest.txt";
+const tekst = fs.readFileSync(nazivDatoteke, "utf8");
 
 const commits = ucitajGitPovijest(tekst);
 
@@ -19,6 +20,7 @@ const brojMergeCommitova = Object.values(commits)
   .filter(commit => commit.parents.length >= 2).length;
 
 console.log("ANALIZA STVARNOG GIT REPOZITORIJA");
+console.log("Datoteka:", nazivDatoteke);
 console.log("--------------------------------");
 console.log("Broj commitova:", brojCommitova);
 console.log("Broj roditeljskih veza:", brojVeza);
