@@ -67,3 +67,4 @@ console.log("TEST 2 - Graf s ciklusom");
 console.log("Je li graf aciklican?", rezultatCiklus.aciklican);
 console.log("Topoloski redoslijed:", rezultatCiklus.redoslijed);
 
+module.exports = {provjeriGraf};

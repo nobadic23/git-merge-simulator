@@ -16,3 +16,5 @@ function ucitajGitPovijest(tekst) {
 
   return commits;
 }
+
+module.exports= {ucitajGitPovijest};
