@@ -1,3 +1,4 @@
+const assert = require("node:assert/strict");
 const { provjeriGraf } = require("./provjeraGrafa");
 const { ucitajGitPovijest } = require("./ucitajGitPovijest");
 
@@ -7,15 +8,18 @@ B A
 A
 `;
 
-const ucitaniCommits = ucitajGitPovijest(gitPodaci);
-const rezultat = provjeriGraf(ucitaniCommits);
+const commits  = ucitajGitPovijest(gitPodaci);
+const rezultat = provjeriGraf(commits );
 
-console.log("TEST 3 - Ispravna povijest");
-console.log("Aciklican:", rezultat.aciklican);
-console.log("Redoslijed:", rezultat.redoslijed);
+assert.equal(Object.keys(commits).length, 3);
+assert.deepEqual(commits.C.parents, ["B"]);
+assert.deepEqual(commits.B.parents, ["A"]);
+assert.deepEqual(commits.A.parents, []);
 
+assert.equal(rezultat.aciklican, true);
+assert.deepEqual(rezultat.redoslijed, ["C", "B", "A"]);
 
-// TEST 4: Nedostajuci roditelj
+console.log("TEST 3 PROSAO - Ispravno ucitavanje povijesti");
 
 const neispravniPodaci = `
 C B
@@ -23,16 +27,25 @@ B X
 A
 `;
 
-try {
-  const neispravniCommits =
-    ucitajGitPovijest(neispravniPodaci);
+const neispravniCommits =
+  ucitajGitPovijest(neispravniPodaci);
 
-  provjeriGraf(neispravniCommits);
+assert.throws(
+  () => provjeriGraf(neispravniCommits),
+  /Nepostojeci roditelj: X/
+);
 
-  console.log("TEST 4 - Greska nije otkrivena");
-} catch (greska) {
-  console.log(
-    "TEST 4 - Otkriven problem:",
-    greska.message
-  );
-}
+console.log("TEST 4 PROSAO - Nepostojeci roditelj otkriven");
+
+const dupliciraniPodaci = `
+A
+B A
+A
+`;
+
+assert.throws(
+  () => ucitajGitPovijest(dupliciraniPodaci),
+  /Duplicirani commit: A/
+);
+
+console.log("TEST 5 PROSAO - Duplicirani commit otkriven");
