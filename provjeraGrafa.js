@@ -52,9 +52,6 @@ const scenarijS5 = {
 
 const rezultat = provjeriGraf(scenarijS5);
 
-console.log("TEST 1 - Ispravan graf S5");
-console.log("Je li graf aciklican?", rezultat.aciklican);
-console.log("Topoloski redoslijed:", rezultat.redoslijed);
 
 const grafSCiklusom = {
   X: { id: "X", parents: ["Y"] },
@@ -63,8 +60,5 @@ const grafSCiklusom = {
 
 const rezultatCiklus = provjeriGraf(grafSCiklusom);
 
-console.log("TEST 2 - Graf s ciklusom");
-console.log("Je li graf aciklican?", rezultatCiklus.aciklican);
-console.log("Topoloski redoslijed:", rezultatCiklus.redoslijed);
 
 module.exports = {provjeriGraf};
