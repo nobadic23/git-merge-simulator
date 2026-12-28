@@ -1,0 +1,103 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="760" height="420"
+     viewBox="0 0 760 420">
+
+<rect width="760" height="420" fill="white"/>
+
+<text x="380" y="35" text-anchor="middle"
+      font-size="21" font-family="Arial"
+      font-weight="bold">
+  Usporedba Git repozitorija
+</text>
+
+<line x1="75" y1="325" x2="700" y2="325"
+      stroke="#333" stroke-width="2"/>
+
+      <rect x="130" y="95"
+            width="45" height="230"
+            fill="#2563eb"/>
+
+      <text x="152" y="86"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">10</text>
+    
+      <rect x="195" y="118"
+            width="45" height="207"
+            fill="#10b981"/>
+
+      <text x="217" y="109"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">9</text>
+    
+      <rect x="260" y="325"
+            width="45" height="0"
+            fill="#f59e0b"/>
+
+      <text x="282" y="316"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">0</text>
+    
+    <text x="195" y="352"
+          text-anchor="middle"
+          font-size="16" font-family="Arial">
+      Nas projekt
+    </text>
+  
+      <rect x="450" y="210"
+            width="45" height="115"
+            fill="#2563eb"/>
+
+      <text x="472" y="201"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">5</text>
+    
+      <rect x="515" y="210"
+            width="45" height="115"
+            fill="#10b981"/>
+
+      <text x="537" y="201"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">5</text>
+    
+      <rect x="580" y="302"
+            width="45" height="23"
+            fill="#f59e0b"/>
+
+      <text x="602" y="293"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">1</text>
+    
+    <text x="515" y="352"
+          text-anchor="middle"
+          font-size="16" font-family="Arial">
+      Hello-World
+    </text>
+  
+    <rect x="100" y="385" width="15" height="15"
+          fill="#2563eb"/>
+    <text x="122" y="398"
+          font-family="Arial" font-size="13">
+      Commitovi
+    </text>
+  
+    <rect x="310" y="385" width="15" height="15"
+          fill="#10b981"/>
+    <text x="332" y="398"
+          font-family="Arial" font-size="13">
+      Roditeljske veze
+    </text>
+  
+    <rect x="520" y="385" width="15" height="15"
+          fill="#f59e0b"/>
+    <text x="542" y="398"
+          font-family="Arial" font-size="13">
+      Merge commitovi
+    </text>
+  </svg>
