@@ -1,4 +1,5 @@
-// TEST 3: Ispravna Git povijest
+const { provjeriGraf } = require("./provjeraGrafa");
+const { ucitajGitPovijest } = require("./ucitajGitPovijest");
 
 const gitPodaci = `
 C B
