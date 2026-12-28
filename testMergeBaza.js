@@ -24,3 +24,17 @@ console.log(
   usporediBaze(["B", "A"], ocekivaneBaze)
 );
 
+console.log(
+  "TEST 1 - Jednake baze:",
+  usporediBaze(["B", "A"], ["A", "B"])
+);
+
+console.log(
+  "TEST 2 - Nedostaje jedna baza:",
+  usporediBaze(["A"], ["A", "B"])
+);
+
+console.log(
+  "TEST 3 - Pogresna baza:",
+  usporediBaze(["A", "R"], ["A", "B"])
+);
