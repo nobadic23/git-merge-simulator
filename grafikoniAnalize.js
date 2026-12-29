@@ -31,6 +31,7 @@ const podaci = [
   analiziraj("git-povijest-2.txt", "Hello-World"),
   analiziraj("git-povijest-3.txt", "git/git")
 ];
+const podaciSlika1 = podaci.filter(repo => repo.naziv === "git/git");
 
 const boje = ["#2563eb", "#10b981", "#f59e0b"];
 const pokazatelji = [
@@ -56,14 +57,15 @@ let svg = `
 <text x="380" y="35" text-anchor="middle"
       font-size="21" font-family="Arial"
       font-weight="bold">
-  Usporedba Git repozitorija
+ Broj commitova, roditeljskih veza i merge commitova u repozitoriju git/git
 </text>
 
 <line x1="75" y1="325" x2="700" y2="325"
       stroke="#333" stroke-width="2"/>
 `;
 
-podaci.forEach((repo, i) => {
+
+podaciSlika1.forEach((repo, i) => {
   pokazatelji.forEach(([kljuc], j) => {
     const vrijednost = repo[kljuc];
     const visina = vrijednost / maksimum * 230;
