@@ -28,7 +28,8 @@ function analiziraj(datoteka, naziv) {
 
 const podaci = [
   analiziraj("git-povijest.txt", "Nas projekt"),
-  analiziraj("git-povijest-2.txt", "Hello-World")
+  analiziraj("git-povijest-2.txt", "Hello-World"),
+  analiziraj("git-povijest-3.txt", "git/git")
 ];
 
 const boje = ["#2563eb", "#10b981", "#f59e0b"];
@@ -66,7 +67,7 @@ podaci.forEach((repo, i) => {
   pokazatelji.forEach(([kljuc], j) => {
     const vrijednost = repo[kljuc];
     const visina = vrijednost / maksimum * 230;
-    const x = 130 + i * 320 + j * 65;
+    const x = 85 + i * 215 + j * 55;
     const y = 325 - visina;
 
     svg += `
@@ -82,7 +83,7 @@ podaci.forEach((repo, i) => {
   });
 
   svg += `
-    <text x="${195 + i * 320}" y="352"
+    <text x="${150 + i * 215}" y="352"
           text-anchor="middle"
           font-size="16" font-family="Arial">
       ${repo.naziv}
@@ -138,8 +139,8 @@ podaci.forEach((repo, i) => {
     ? 0
     : (repo.merge / repo.commitovi) * 100;
 
-  const visinaStupca = postotak / 25 * 240;
-  const x = 170 + i * 270;
+  const visinaStupca = postotak / 35 * 240;
+  const x = 130 + i * 190;
   const y = 320 - visinaStupca;
 
   svgPostotci += `
@@ -167,12 +168,14 @@ svgPostotci += `
 
   <text x="75" y="325" text-anchor="end"
         font-family="Arial" font-size="13">0%</text>
-  <text x="75" y="229" text-anchor="end"
+  <text x="75" y="256" text-anchor="end"
         font-family="Arial" font-size="13">10%</text>
-  <text x="75" y="133" text-anchor="end"
+  <text x="75" y="188" text-anchor="end"
         font-family="Arial" font-size="13">20%</text>
+  <text x="75" y="119" text-anchor="end"
+        font-family="Arial" font-size="13">30%</text>
   <text x="75" y="85" text-anchor="end"
-        font-family="Arial" font-size="13">25%</text>
+        font-family="Arial" font-size="13">35%</text>
 `;
 
 svgPostotci += "</svg>";

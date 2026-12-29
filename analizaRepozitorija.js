@@ -26,4 +26,14 @@ console.log("Broj commitova:", brojCommitova);
 console.log("Broj roditeljskih veza:", brojVeza);
 console.log("Broj merge commitova:", brojMergeCommitova);
 console.log("Graf je aciklican:", rezultat.aciklican);
-console.log("Topoloski redoslijed:", rezultat.redoslijed);
+console.log(
+  "Broj topoloski obradenih commitova:",
+  rezultat.redoslijed.length
+);
+
+console.log(
+  "Udio merge commitova:",
+  brojCommitova === 0
+    ? "Nije definiran"
+    : ((brojMergeCommitova / brojCommitova) * 100).toFixed(2) + "%"
+);

@@ -14,70 +14,103 @@
 <line x1="75" y1="325" x2="700" y2="325"
       stroke="#333" stroke-width="2"/>
 
-      <rect x="130" y="95"
-            width="45" height="230"
+      <rect x="85" y="324.9764358748438"
+            width="45" height="0.023564125156240397"
             fill="#2563eb"/>
 
-      <text x="152" y="86"
+      <text x="107" y="315.9764358748438"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">10</text>
     
-      <rect x="195" y="118"
-            width="45" height="207"
+      <rect x="140" y="324.9787922873594"
+            width="45" height="0.021207712640616355"
             fill="#10b981"/>
 
-      <text x="217" y="109"
+      <text x="162" y="315.9787922873594"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">9</text>
     
-      <rect x="260" y="325"
+      <rect x="195" y="325"
             width="45" height="0"
             fill="#f59e0b"/>
 
-      <text x="282" y="316"
+      <text x="217" y="316"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">0</text>
     
-    <text x="195" y="352"
+    <text x="150" y="352"
           text-anchor="middle"
           font-size="16" font-family="Arial">
       Nas projekt
     </text>
   
-      <rect x="450" y="210"
-            width="45" height="115"
+      <rect x="300" y="324.9882179374219"
+            width="45" height="0.011782062578120199"
             fill="#2563eb"/>
 
-      <text x="472" y="201"
+      <text x="322" y="315.9882179374219"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">5</text>
     
-      <rect x="515" y="210"
-            width="45" height="115"
+      <rect x="355" y="324.9882179374219"
+            width="45" height="0.011782062578120199"
             fill="#10b981"/>
 
-      <text x="537" y="201"
+      <text x="377" y="315.9882179374219"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">5</text>
     
-      <rect x="580" y="302"
-            width="45" height="23"
+      <rect x="410" y="324.9976435874844"
+            width="45" height="0.0023564125156240396"
             fill="#f59e0b"/>
 
-      <text x="602" y="293"
+      <text x="432" y="315.9976435874844"
             text-anchor="middle"
             font-size="15" font-family="Arial"
             fill="#222">1</text>
     
-    <text x="515" y="352"
+    <text x="365" y="352"
           text-anchor="middle"
           font-size="16" font-family="Arial">
       Hello-World
+    </text>
+  
+      <rect x="515" y="143.9638956621519"
+            width="45" height="181.0361043378481"
+            fill="#2563eb"/>
+
+      <text x="537" y="134.9638956621519"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">76827</text>
+    
+      <rect x="570" y="95"
+            width="45" height="230"
+            fill="#10b981"/>
+
+      <text x="592" y="86"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">97606</text>
+    
+      <rect x="625" y="275.8805811118169"
+            width="45" height="49.119418888183105"
+            fill="#f59e0b"/>
+
+      <text x="647" y="266.8805811118169"
+            text-anchor="middle"
+            font-size="15" font-family="Arial"
+            fill="#222">20845</text>
+    
+    <text x="580" y="352"
+          text-anchor="middle"
+          font-size="16" font-family="Arial">
+      git/git
     </text>
   
     <rect x="100" y="385" width="15" height="15"
